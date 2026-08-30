@@ -1,0 +1,27 @@
+{
+  "version": "latest",
+  "actions": [
+    {
+      "id": "fix-period-spaces",
+      "name": "Fix Period Spaces",
+      "version": "latest",
+      "asset": {
+        "path": "fix-period-spaces.clinkext",
+        "url": "https://github.com/dobrerares/clink-period-fix-action/releases/download/latest/fix-period-spaces.clinkext",
+        "sha256": "d707eb2cee96ebf654d3cd4469eba52c55369483d0c7d63292c31a2b375b5916",
+        "byteCount": 498
+      }
+    },
+    {
+      "id": "fix-punctuation-spaces",
+      "name": "Fix Punctuation Spaces",
+      "version": "latest",
+      "asset": {
+        "path": "fix-punctuation-spaces.clinkext",
+        "url": "https://github.com/dobrerares/clink-period-fix-action/releases/download/latest/fix-punctuation-spaces.clinkext",
+        "sha256": "3f6b5515166fcc329e1274c38bdbc6c71aa3d0f7c9a3212f37dbe4e950f7b879",
+        "byteCount": 518
+      }
+    }
+  ]
+}
